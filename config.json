@@ -1,0 +1,9 @@
+{
+  "interval_seconds": 30,
+  "fails_before_alert": 3,
+  "devices": [
+    {"name": "Router", "address": "192.168.0.1"},
+    {"name": "Google DNS", "address": "8.8.8.8"},
+    {"name": "Cloudflare DNS", "address": "1.1.1.1"}
+  ]
+}
